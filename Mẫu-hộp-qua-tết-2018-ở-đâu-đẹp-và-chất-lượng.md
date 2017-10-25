@@ -12,8 +12,9 @@ Rất nhiều đại điểm cho bạn chọn lọc, như có thể tới các t
 
 Còn rất hầu hết mẫu hộp qua tết khác tại để những ban xem qua, ví như chọn được món nào thì bạn chỉ cần tậu online, họ sẽ giao đến tận nhà cho bạn, hoặc có thể đến trực tiếp ưng chuẩn địa chỉ [http://gioquatet89.com/sp/hop-qua-tet](http://gioquatet89.com/sp/hop-qua-tet)
 
+Cùng xem qua [https://www.linkedin.com/pulse/gio-qua-tet-2018-tu-vo/](mẫu hộp quà tết 2018) mới nhất
+
 CÔNG TY TNHH TMDV LY NGUYỄN
 ĐỊA CHỈ: 89 THÀNH MỸ, PHƯỜNG 8, QUẬN TÂN BÌNH, TP.HCM
-EMAIL: LYNGUYENTHE@GMAIL.COM
 WEBSITE: GIOQUATET89.COM
 HOTLINE: 0934 826 299 - 0934 826 269
